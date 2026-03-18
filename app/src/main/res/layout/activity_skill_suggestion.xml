@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/skillbridge_bg"
+    android:padding="20dp">
+
+
+    <ImageView
+        android:id="@+id/logoTop"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="100dp"
+        android:background="@drawable/circle_clip"
+        android:clipToOutline="true"
+        android:padding="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/sk_logo" />
+
+
+    <TextView
+        android:id="@+id/textLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recommendations"
+        android:textColor="#F5F5F0"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="25dp"/>
+
+
+    <TextView
+        android:id="@+id/textViewSelectedField"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#E6D3B3"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+
+    <TextView
+        android:id="@+id/textSuggestion1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#F5F5F0"
+        android:textSize="20sp"
+        android:layout_marginVertical="6dp"/>
+
+    <TextView
+        android:id="@+id/textSuggestion2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#F5F5F0"
+        android:textSize="20sp"
+        android:layout_marginVertical="6dp"/>
+
+    <TextView
+        android:id="@+id/textSuggestion3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#F5F5F0"
+        android:textSize="20sp"
+        android:layout_marginVertical="6dp"/>
+
+    <TextView
+        android:id="@+id/textSuggestion4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#F5F5F0"
+        android:textSize="20sp"
+        android:layout_marginVertical="6dp"/>
+
+    <TextView
+        android:id="@+id/textSuggestion5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#F5F5F0"
+        android:textSize="20sp"
+        android:layout_marginVertical="6dp"/>
+
+    <TextView
+        android:id="@+id/textSuggestion6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#F5F5F0"
+        android:textSize="20sp"
+        android:layout_marginVertical="6dp"/>
+
+    <TextView
+        android:id="@+id/textSuggestion7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#F5F5F0"
+        android:textSize="20sp"
+        android:layout_marginBottom="20dp"/>
+
+
+    <TextView
+        android:id="@+id/textHelpfulMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="We hope this helps you improve!"
+        android:textColor="#3E2723"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+
+    <Button
+        android:id="@+id/buttonFeedback"
+        android:layout_width="260dp"
+        android:layout_height="65dp"
+        android:layout_gravity="center"
+        android:backgroundTint="#E6D3B3"
+        android:text="Give Feedback"
+        android:textAllCaps="false"
+        android:textColor="#3E2723"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>

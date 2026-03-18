@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/skillbridge_bg">
+
+
+    <ImageView
+        android:id="@+id/logoTop"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginBottom="15dp"
+        android:background="@drawable/circle_clip"
+        android:clipToOutline="true"
+        android:outlineProvider="background"
+        android:padding="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/sk_logo"
+        app:layout_constraintBottom_toTopOf="@+id/textupload"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@+id/textupload"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="40dp"
+        android:fontFamily="serif"
+        android:text="Upload Resume"
+        android:textColor="#F5F5F0"
+        android:textSize="33sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/textSelectedFileLabel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logoTop" />
+
+
+    <TextView
+        android:id="@+id/textSelectedFileLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"
+        android:text="Selected File"
+        android:textColor="#F5F5F0"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/textViewSelectedFile"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textupload" />
+
+
+    <TextView
+        android:id="@+id/textViewSelectedFile"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="40dp"
+        android:padding="10dp"
+        android:text="No file selected"
+        android:textAlignment="center"
+        android:textColor="#F5F5F0"
+        android:textSize="25sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textSelectedFileLabel" />
+
+
+    <Button
+        android:id="@+id/buttonChooseFile"
+        android:layout_width="313dp"
+        android:layout_height="66dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="5dp"
+        android:backgroundTint="#E6D3B3"
+        android:elevation="8dp"
+        android:text="Choose Resume (PDF)"
+        android:textAllCaps="false"
+        android:textColor="#3E2723"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:cornerRadius="30dp"
+        app:layout_constraintBottom_toTopOf="@+id/buttonAnalyzeResume"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textViewSelectedFile" />
+
+
+    <Button
+        android:id="@+id/buttonAnalyzeResume"
+        android:layout_width="313dp"
+        android:layout_height="66dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="5dp"
+        android:backgroundTint="#E6D3B3"
+        android:elevation="8dp"
+        android:text="Analyze Resume"
+        android:textAllCaps="false"
+        android:textColor="#3E2723"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:cornerRadius="30dp"
+        app:layout_constraintBottom_toTopOf="@+id/buttonCancelUpload"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/buttonChooseFile" />
+
+
+    <Button
+        android:id="@+id/buttonCancelUpload"
+        android:layout_width="313dp"
+        android:layout_height="66dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="64dp"
+        android:backgroundTint="#E6D3B3"
+        android:elevation="8dp"
+        android:text="Cancel"
+        android:textAllCaps="false"
+        android:textColor="#3E2723"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:cornerRadius="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/buttonAnalyzeResume" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

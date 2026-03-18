@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/skillbridge_bg">
+
+  <ImageView
+      android:id="@+id/logoTop"
+      android:layout_width="140dp"
+      android:layout_height="140dp"
+      android:layout_marginTop="100dp"
+      android:background="@drawable/circle_clip"
+      android:clipToOutline="true"
+      android:outlineProvider="background"
+      android:padding="4dp"
+      android:scaleType="centerCrop"
+      android:src="@drawable/sk_logo"
+      app:layout_constraintBottom_toTopOf="@+id/textfeed"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+
+
+  <TextView
+      android:id="@+id/textfeed"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="10dp"
+      android:layout_marginBottom="6dp"
+      android:fontFamily="serif"
+      android:text="App Feedback"
+      android:textColor="#F5F5F0"
+      android:textSize="34sp"
+      android:textStyle="bold"
+      app:layout_constraintBottom_toTopOf="@+id/textSubHeading"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/logoTop" />
+
+
+  <TextView
+      android:id="@+id/textSubHeading"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="6dp"
+      android:layout_marginBottom="5dp"
+      android:text="Your feedback helps us improve"
+      android:textColor="#E6D3B3"
+      android:textSize="24sp"
+      app:layout_constraintBottom_toTopOf="@+id/ratingBar"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/textfeed" />
+
+
+  <RatingBar
+      android:id="@+id/ratingBar"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginStart="96dp"
+      android:layout_marginTop="30dp"
+      android:layout_marginEnd="75dp"
+      android:layout_marginBottom="10dp"
+      android:numStars="5"
+      android:progressBackgroundTint="#555555"
+      android:progressTint="#E6D3B3"
+      android:scaleX="1.3"
+      android:scaleY="1.3"
+      android:secondaryProgressTint="#E6D3B3"
+      android:stepSize="1.0"
+      app:layout_constraintBottom_toTopOf="@+id/editFeedback"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@+id/textSubHeading" />
+
+  <EditText
+      android:id="@+id/editFeedback"
+      android:layout_width="0dp"
+      android:layout_height="180dp"
+      android:layout_marginStart="30dp"
+      android:layout_marginTop="5dp"
+      android:layout_marginEnd="30dp"
+      android:layout_marginBottom="20dp"
+      android:gravity="top"
+      android:hint="Type your suggestions here..."
+      android:padding="15dp"
+      android:textColor="#F5F5F0"
+      android:textColorHint="#E6D3B3"
+      android:textSize="25sp"
+      app:layout_constraintBottom_toTopOf="@+id/buttonSubmitFeedback"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/ratingBar" />
+
+
+  <Button
+      android:id="@+id/buttonSubmitFeedback"
+      android:layout_width="260dp"
+      android:layout_height="65dp"
+      android:layout_marginTop="10dp"
+      android:layout_marginBottom="100dp"
+      android:backgroundTint="#E6D3B3"
+      android:elevation="8dp"
+      android:text="Submit"
+      android:textAllCaps="false"
+      android:textColor="#3E2723"
+      android:textSize="25sp"
+      android:textStyle="bold"
+      app:cornerRadius="30dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/editFeedback" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

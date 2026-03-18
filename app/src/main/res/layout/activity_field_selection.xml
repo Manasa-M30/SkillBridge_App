@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/skillbridge_bg"
+    tools:context=".Field_selection">
+
+
+    <ImageView
+        android:id="@+id/logoTop"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginBottom="15dp"
+        android:background="@drawable/circle_clip"
+        android:clipToOutline="true"
+        android:outlineProvider="background"
+        android:padding="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/sk_logo"
+        app:layout_constraintBottom_toTopOf="@+id/textLogin"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@+id/textLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="30dp"
+        android:fontFamily="serif"
+        android:text="Career Field Selection"
+        android:textColor="#F5F5F0"
+        android:textSize="33sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/textViewQuestion"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logoTop" />
+
+
+    <TextView
+        android:id="@+id/textViewQuestion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:text="Which field are you interested in?"
+        android:textAlignment="center"
+        android:textColor="#F5F5F0"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/radioGroupFields"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textLogin" />
+
+
+    <RadioGroup
+        android:id="@+id/radioGroupFields"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/textViewQuestion"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <RadioButton
+            android:id="@+id/radioSoftware"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Software Development"
+            android:textColor="#F5F5F0"
+            android:textSize="25sp" />
+
+        <RadioButton
+            android:id="@+id/radioDataScience"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data Science"
+            android:textColor="#F5F5F0"
+            android:textSize="25sp" />
+
+        <RadioButton
+            android:id="@+id/radioUIUX"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UI/UX Design"
+            android:textColor="#F5F5F0"
+            android:textSize="25sp" />
+
+        <RadioButton
+            android:id="@+id/radioCyberSecurity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cyber Security"
+            android:textColor="#F5F5F0"
+            android:textSize="25sp" />
+
+        <RadioButton
+            android:id="@+id/radioDigitalMarketing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Digital Marketing"
+            android:textColor="#F5F5F0"
+            android:textSize="25sp" />
+
+        <RadioButton
+            android:id="@+id/radioCloud"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cloud Computing"
+            android:textColor="#F5F5F0"
+            android:textSize="25sp" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/buttonShowSkills"
+        android:layout_width="260dp"
+        android:layout_height="65dp"
+        android:layout_marginTop="100dp"
+        android:backgroundTint="#E6D3B3"
+        android:elevation="8dp"
+        android:text="Show Required Skills"
+        android:textAllCaps="false"
+        android:textColor="#3E2723"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:cornerRadius="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/radioGroupFields" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

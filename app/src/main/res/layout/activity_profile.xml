@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/skillbridge_bg"
+    tools:context=".ProfileActivity">
+
+
+    <ImageView
+        android:id="@+id/logoTop"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginBottom="15dp"
+        android:background="@drawable/circle_clip"
+        android:clipToOutline="true"
+        android:outlineProvider="background"
+        android:padding="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/sk_logo"
+        app:layout_constraintBottom_toTopOf="@+id/textProfile"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textProfile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="40dp"
+        android:fontFamily="serif"
+        android:text="Your Profile"
+        android:textColor="#F5F5F0"
+        android:textSize="33sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/textName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logoTop" />
+
+
+    <TextView
+        android:id="@+id/textName"
+        android:layout_width="334dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="15dp"
+        android:text="Name: "
+        android:textColor="#F5F5F0"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toTopOf="@+id/textEmail"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textProfile" />
+
+
+    <TextView
+        android:id="@+id/textEmail"
+        android:layout_width="331dp"
+        android:layout_height="62dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="15dp"
+        android:text="Email: "
+        android:textColor="#F5F5F0"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toTopOf="@+id/textPhone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textName" />
+
+
+    <TextView
+        android:id="@+id/textPhone"
+        android:layout_width="331dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="50dp"
+        android:text="Phone:"
+        android:textColor="#F5F5F0"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toTopOf="@+id/buttonUploadResume"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textEmail" />
+
+
+    <Button
+        android:id="@+id/buttonUploadResume"
+        android:layout_width="260dp"
+        android:layout_height="65dp"
+        android:layout_marginTop="50dp"
+        android:backgroundTint="#E6D3B3"
+        android:elevation="8dp"
+        android:text="Upload Resume"
+        android:textAllCaps="false"
+        android:textColor="#3E2723"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:cornerRadius="30dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textPhone" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
